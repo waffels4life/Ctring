@@ -1,6 +1,7 @@
 #include <stddef.h>
+#include "ctring.h"
 
-size_t ctrlen(const char *str) {
+size_t ct_strlen(const char *str) {
     size_t len = 0;
     while (*str != '\0') {
         len++;
@@ -8,7 +9,8 @@ size_t ctrlen(const char *str) {
     }
     return len;
 }
-char *ctrcpy(char *dest, const char *src) {
+
+char *ct_strcpy(char *dest, const char *src) {
     char *start = dest;
     while (*src != '\0') {
         *dest = *src;
@@ -18,7 +20,8 @@ char *ctrcpy(char *dest, const char *src) {
     *dest = '\0';
     return start;
 }
-int ctrcmp(const char *s1, const char *s2) {
+
+int ct_strcmp(const char *s1, const char *s2) {
     while (*s1 == *s2) {
         if (*s1 == '\0')
             return 0;
@@ -27,7 +30,8 @@ int ctrcmp(const char *s1, const char *s2) {
     }
     return (unsigned char)*s1 - (unsigned char)*s2;
 }
-void *cmemcpy(char *dest, const char *src, size_t n) {
+
+void *ct_memcpy(char *dest, const char *src, size_t n) {
     unsigned char *d = (unsigned char *)dest;
     const unsigned char *s = (const unsigned char *)src;
     while (n--) {
