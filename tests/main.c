@@ -31,6 +31,11 @@ int main(void) {
     assert(dest_3[0] == 'a');
     assert(dest_3[1] == 'b');
     assert(dest_3[2] == 'c');
+
+    assert(ct_memcmp("abc", "abc", 3) == 0);
+    assert(ct_memcmp("abc", "abd", 3) < 0);
+    assert(ct_memcmp("abd", "abc", 3) > 0);
+    assert(ct_memcmp("abc", "xyz", 0) == 0);
     printf("All tests passed!\n");
     return 0;
 }
