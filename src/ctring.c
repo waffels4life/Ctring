@@ -39,3 +39,16 @@ void *ct_memcpy(void *dest, const void *src, size_t n) {
     }
     return dest;
 }
+
+int ct_memcmp(const void *s1, const void *s2, size_t n) {
+    const unsigned char *d = (const unsigned char *)s1;
+    const unsigned char *s = (const unsigned char *)s2;
+    while (n--) {
+        if (*d != *s)
+            return *d - *s;
+
+        d++;
+        s++;
+    }
+    return 0;
+}
