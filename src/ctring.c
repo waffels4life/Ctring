@@ -52,3 +52,15 @@ int ct_memcmp(const void *s1, const void *s2, size_t n) {
     }
     return 0;
 }
+
+
+void *ct_memset(void *ptr, const int value, size_t n) {
+    unsigned char *d = (unsigned char *)ptr;
+    const unsigned char byte = (unsigned char)value;
+
+    while (n--) {
+        *d++ = byte;
+    }
+
+    return ptr;
+}
