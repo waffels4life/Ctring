@@ -1,6 +1,11 @@
-# Ctring
 
-**Ctring** is a lightweight C library providing fundamental string and memory manipulation functions.
+<div style=text-align:center>
+<img src="img.png" width=200 alt="logo">
+<h2>Ctring</h2>
+<p>Ctring is a lightweight C library providing fundamental string and memory manipulation functions.</p>
+</div>
+
+---
 
 The project focuses on implementing essential operations from scratch to better understand C strings, pointers, memory management, and low-level data manipulation.
 
